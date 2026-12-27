@@ -9,6 +9,8 @@ import os
 # Gemini's tabs/lunch/eleven structure was recognisable but
 # flat at the end; swapping comment-reading for houseplant
 # grudges gives the lie a memorable, specific collapse.
+# Revision after running it: 151 of 240 chars, still exactly
+# one sentence; no second sentence sneaks in after "eleven".
 TEXT = (
     "Today I'll open only the tabs I need, eat lunch away "
     "from my keyboard, and be asleep by eleven instead of "
